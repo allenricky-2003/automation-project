@@ -172,24 +172,15 @@ automation-project/
 
 **Please Note:** This repository contains testing activities performed using different tools. The following clarification explains the actual tools used for test execution, report generation, and learning purposes.
 
-### 1. API Testing – Postman
 
-- RESTful Booker API testing was primarily performed using **Postman**.
-- The API testing reports and execution results presented in this project are generated from Postman test executions.
-- The API test files available in the GitHub repository under the Playwright project are maintained separately for **personal learning, practice, and understanding API automation using Playwright and TypeScript**.
-- These Playwright API test files are not the source of the Postman execution reports.
-- The presence of Playwright API test files in this repository does not indicate that the displayed Postman API reports were generated using Playwright.
 
-### 2. Performance Testing – Apache JMeter
+### 1. Performance Testing – Apache JMeter
 
 - Performance testing was performed using **Apache JMeter**.
 - JMeter was used to execute performance testing scenarios and understand application/API performance.
 - Performance testing results and reports are separate from Playwright functional and API automation reports.
 
-### 3. UI, Viewport & Accessibility Testing – Playwright
 
-- UI functional testing, viewport testing, and accessibility testing were implemented using **Playwright with TypeScript**.
-- Playwright HTML reports represent the execution results of the corresponding Playwright test cases.
 
 **This clarification is provided to maintain transparency and distinguish between actual test execution, report generation, and personal learning activities. Each tool was used for its respective testing purpose.**
 
